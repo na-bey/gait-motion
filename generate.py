@@ -100,7 +100,7 @@ def pose(frame,mode='mix'):
     yaw=-mix(4.8,6.3,lower)*cos(a+.2)
     roll=3.2*sin(a+.45)
     chest=mix(4.3,7.2,upper)*cos(a-.25)
-    lean=-mix(3.,7.5,upper)
+    lean=mix(3.,7.5,upper)  # +X rotates the up axis toward +Z (forward).
     root_x=mix(2.3,1.25,lower)*sin(a+.35)
     world={'hips':rotation(0,yaw,roll)}
     for name,w in zip(SPINE,SHARE):
